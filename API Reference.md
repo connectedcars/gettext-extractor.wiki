@@ -59,44 +59,59 @@
 
 
 
-### `toGettextMessages()`
+### `getMessages()`
 
-*Converts the extracted messages to an object of contexts in Gettext format.*
+*Gets all extracted messages*
 
 #### Return Value
 
-*object* · All extracted message data · The format is compatible with [gettext-parser][gettext-parser-translations]
-
-##### Example
-
-```json
-{
-  "": {
-    "Foo": {
-      "msgid": "Foo",
-      "comments": {
-        "reference": "src/foo.ts:42"
-      }
-    }
-  },
-  "Different context": {
-    "Foo in a different context": {
-      "msgid": "Foo in a different context",
-      "msgid_plural": "Foos in a different context",
-      "msgctxt": "Different context",
-      "comments": {
-        "reference": "src/bar.ts:157",
-        "extracted": "Comment about Foo"
-      }
-    }
-  }
-}
-```
+*array* · List of message objects, properties are described below 
 
 
-### `toPotString()`
+| Name | Type | Details |
+| --- | --- | --- |
+| `text` | *string* | Message string |
+| `textPlural` | *string* | Plural version of the message string |
+| `context` | *string* | Message context |
+| `references` | *string[]* | Array of file references where the message was extracted from |
+| `comments` | *string[]* | Array of comments for this message |
+
+### `getContexts()`
+
+*Gets all contexts and their messages*
+
+#### Return Value
+
+*array* · List of context objects, properties are described below
+
+| Name | Type | Details |
+| --- | --- | --- |
+| `name` | *string* | Name of the context |
+| `messages` | *array* | Array of message objects (same properties as for [`getMessages()`](#getmessages)) |
+
+### `getMessagesByContext(context)`
+
+*Gets the messages from a context*
+
+#### Parameters
+
+| Name | Type | Details |
+| --- | --- | --- |
+| `context` | *string* | **Required** · Context name |
+
+#### Return Value
+
+*array* · List of message objects (same properties as for [`getMessages()`](#getmessages))
+
+### `getPotString([headers])`
 
 *Converts the extracted messages to a Gettext template string.*
+
+#### Parameters
+
+| Name | Type | Details |
+| --- | --- | --- |
+| `headers` | *object* | Dictionary of PO headers to set · by default `Content-Type` is already set to `text/plain; charset=UTF-8` |
 
 #### Return Value
 
@@ -109,16 +124,17 @@
 msgid "Foo"
 msgstr ""
 
-#: src/bar.ts:157
 #. A comment
+#: src/bar.ts:157
 msgctxt "Different context"
 msgid "Foo in a different context"
 msgid_plural "Foos in a different context"
 msgstr[0] ""
+msgstr[1] ""
 ```
 
 
-### `savePotFile(fileName)`
+### `savePotFile(fileName, [headers])`
 
 *Saves the extracted messages as Gettext template into a file.*
 
@@ -127,13 +143,14 @@ msgstr[0] ""
 | Name | Type | Details |
 | --- | --- | --- |
 | `fileName` | *string* | **Required** · Path to `.pot` file |
+| `headers` | *object* | Dictionary of PO headers to set · by default `Content-Type` is already set to `text/plain; charset=UTF-8` |
 
 #### Return Value
 
 *void*
 
 
-### `savePotFileAsync(fileName)`
+### `savePotFileAsync(fileName, [headers])`
 
 *Saves the extracted messages as Gettext template into a file asynchronously.*
 
@@ -142,6 +159,7 @@ msgstr[0] ""
 | Name | Type | Details |
 | --- | --- | --- |
 | `fileName` | *string* | **Required** · Path to `.pot` file |
+| `headers` | *object* | Dictionary of PO headers to set · by default `Content-Type` is already set to `text/plain; charset=UTF-8` |
 
 #### Return Value
 
@@ -477,6 +495,5 @@ The following selectors (and any valid combination of them) are supported:
 | `preserveIndentation` | *boolean* | `false` | If set to `true`, white space at the beginning of the line will not get removed |
 | `replaceNewLines` | *false* or *string* | `false` | If a string is provided all new lines will be replaced with it | 
 
-[gettext-parser-translations]: https://github.com/smhg/gettext-parser#translations
 [node-glob-primer]: https://github.com/isaacs/node-glob#glob-primer
 [node-glob-options]: https://github.com/isaacs/node-glob#options

@@ -159,9 +159,10 @@ Messages in `template.pot`
 msgid "One new message"
 msgid_plural "{{n}} new messages"
 msgstr[0] ""
+msgstr[1] ""
 
-#: view.jsx:14
 #. Comment
+#: view.jsx:14
 msgid "Refresh"
 msgstr ""
 

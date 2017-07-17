@@ -150,6 +150,7 @@ msgctxt "Menu"
 msgid "{{n}} notification"
 msgid_plural "{{n}} notifications"
 msgstr[0] ""
+msgstr[1] ""
 
 #: header.html:6
 msgctxt "Menu"
