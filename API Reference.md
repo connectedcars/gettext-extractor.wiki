@@ -239,6 +239,7 @@ extractor
 | `fileName` | *string* | File name used for references (file and line number)<br/>if omitted, no references will be added to the catalog |
 | `options` | *object* | Parse options |
 | →&nbsp;`lineNumberStart` | *number* | Number of the first line in the source · Default is `1` |
+| →&nbsp;`transformSource` | *function* | Function that takes the source as string and returns a string · Can be useful for custom pre-processing |
 | →&nbsp;`scriptKind` | *enum* | Language variation [details below](#scriptkind) |
 
 #### Return Value
@@ -257,6 +258,7 @@ extractor
 | `fileName` | *string* | **Required** · Path to the file to parse |
 | `options` | *object* | Parse options |
 | →&nbsp;`lineNumberStart` | *number* | Number of the first line in the source · Default is `1` |
+| →&nbsp;`transformSource` | *function* | Function that takes the source as string and returns a string · Can be useful for custom pre-processing |
 | →&nbsp;`scriptKind` | *enum* | Language variation [details below](#scriptkind) |
 
 #### Return Value
@@ -276,6 +278,7 @@ extractor
 | `globOptions` | *object* | Options for node-glob · details in the [node-glob docs][node-glob-options] |
 | `options` | *object* | Parse options |
 | →&nbsp;`lineNumberStart` | *number* | Number of the first line in the source · Default is `1` |
+| →&nbsp;`transformSource` | *function* | Function that takes the source as string and returns a string · Can be useful for custom pre-processing |
 | →&nbsp;`scriptKind` | *enum* | Language variation [details below](#scriptkind) |
 
 #### Return Value
@@ -384,6 +387,7 @@ extractor
 | `fileName` | *string* | File name used for references (file and line number)<br/>if omitted, no references will be added to the catalog |
 | `options` | *object* | Parse options |
 | →&nbsp;`lineNumberStart` | *number* | Number of the first line in the source · Default is `1` |
+| →&nbsp;`transformSource` | *function* | Function that takes the source as string and returns a string · Can be useful for custom pre-processing |
 
 #### Return Value
 
@@ -401,6 +405,7 @@ extractor
 | `fileName` | *string* | **Required** · Path to the file to parse |
 | `options` | *object* | Parse options |
 | →&nbsp;`lineNumberStart` | *number* | Number of the first line in the source · Default is `1` |
+| →&nbsp;`transformSource` | *function* | Function that takes the source as string and returns a string · Can be useful for custom pre-processing |
 
 #### Return Value
 
@@ -419,6 +424,7 @@ extractor
 | `globOptions` | *object* | Options for node-glob · details in the [node-glob docs][node-glob-options] |
 | `options` | *object* | Parse options |
 | →&nbsp;`lineNumberStart` | *number* | Number of the first line in the source · Default is `1` |
+| →&nbsp;`transformSource` | *function* | Function that takes the source as string and returns a string · Can be useful for custom pre-processing |
 
 #### Return Value
 
