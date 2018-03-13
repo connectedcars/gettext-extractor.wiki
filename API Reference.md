@@ -11,8 +11,8 @@
 
 #### Parameters
 
-| Name | Type | Details |
-| --- | --- | --- |
+| Name         | Type    | Details                                                                                                                       |
+|:-------------|:--------|:------------------------------------------------------------------------------------------------------------------------------|
 | `extractors` | *array* | Extractor functions which will be used with this parser. They can also be added to the parser later, by using `addExtractor`. |
 
 #### Return Value
@@ -25,8 +25,8 @@
 
 #### Parameters
 
-| Name | Type | Details |
-| --- | --- | --- |
+| Name         | Type    | Details                                                                                                                       |
+|:-------------|:--------|:------------------------------------------------------------------------------------------------------------------------------|
 | `extractors` | *array* | Extractor functions which will be used with this parser. They can also be added to the parser later, by using `addExtractor`. |
 
 #### Return Value
@@ -42,14 +42,14 @@
 
 #### Parameters
 
-| Name | Type | Details |
-| --- | --- | --- |
-| `message` | *object* | Message data |
-| →&nbsp;`text` | *string* | **Required** · Message string |
-| →&nbsp;`textPlural` | *string* | Plural version of the message string |
-| →&nbsp;`context` | *string* | Message context · if empty or omitted, the message will be added without a context |
+| Name                | Type       | Details                                                                                                           |
+|:--------------------|:-----------|:------------------------------------------------------------------------------------------------------------------|
+| `message`           | *object*   | Message data                                                                                                      |
+| →&nbsp;`text`       | *string*   | **Required** · Message string                                                                                     |
+| →&nbsp;`textPlural` | *string*   | Plural version of the message string                                                                              |
+| →&nbsp;`context`    | *string*   | Message context · if empty or omitted, the message will be added without a context                                |
 | →&nbsp;`references` | *string[]* | Array of file references where the message was extracted from<br/>Usually in the format `<filename>:<linenumber>` |
-| →&nbsp;`comments` | *string[]* | Array of comments for this message |
+| →&nbsp;`comments`   | *string[]* | Array of comments for this message                                                                                |
 
 #### Return Value
 
@@ -68,13 +68,13 @@
 *array* · List of message objects, properties are described below 
 
 
-| Name | Type | Details |
-| --- | --- | --- |
-| `text` | *string* | Message string |
-| `textPlural` | *string* | Plural version of the message string |
-| `context` | *string* | Message context |
+| Name         | Type       | Details                                                       |
+|:-------------|:-----------|:--------------------------------------------------------------|
+| `text`       | *string*   | Message string                                                |
+| `textPlural` | *string*   | Plural version of the message string                          |
+| `context`    | *string*   | Message context                                               |
 | `references` | *string[]* | Array of file references where the message was extracted from |
-| `comments` | *string[]* | Array of comments for this message |
+| `comments`   | *string[]* | Array of comments for this message                            |
 
 ### `getContexts()`
 
@@ -84,10 +84,10 @@
 
 *array* · List of context objects, properties are described below
 
-| Name | Type | Details |
-| --- | --- | --- |
-| `name` | *string* | Name of the context |
-| `messages` | *array* | Array of message objects (same properties as for [`getMessages()`](#getmessages)) |
+| Name       | Type     | Details                                                                           |
+|:-----------|:---------|:----------------------------------------------------------------------------------|
+| `name`     | *string* | Name of the context                                                               |
+| `messages` | *array*  | Array of message objects (same properties as for [`getMessages()`](#getmessages)) |
 
 ### `getMessagesByContext(context)`
 
@@ -95,8 +95,8 @@
 
 #### Parameters
 
-| Name | Type | Details |
-| --- | --- | --- |
+| Name      | Type     | Details                     |
+|:----------|:---------|:----------------------------|
 | `context` | *string* | **Required** · Context name |
 
 #### Return Value
@@ -109,8 +109,8 @@
 
 #### Parameters
 
-| Name | Type | Details |
-| --- | --- | --- |
+| Name      | Type     | Details                                                                                                   |
+|:----------|:---------|:----------------------------------------------------------------------------------------------------------|
 | `headers` | *object* | Dictionary of PO headers to set · by default `Content-Type` is already set to `text/plain; charset=UTF-8` |
 
 #### Return Value
@@ -140,10 +140,10 @@ msgstr[1] ""
 
 #### Parameters
 
-| Name | Type | Details |
-| --- | --- | --- |
-| `fileName` | *string* | **Required** · Path to `.pot` file |
-| `headers` | *object* | Dictionary of PO headers to set · by default `Content-Type` is already set to `text/plain; charset=UTF-8` |
+| Name       | Type     | Details                                                                                                   |
+|:-----------|:---------|:----------------------------------------------------------------------------------------------------------|
+| `fileName` | *string* | **Required** · Path to `.pot` file                                                                        |
+| `headers`  | *object* | Dictionary of PO headers to set · by default `Content-Type` is already set to `text/plain; charset=UTF-8` |
 
 #### Return Value
 
@@ -156,10 +156,10 @@ msgstr[1] ""
 
 #### Parameters
 
-| Name | Type | Details |
-| --- | --- | --- |
-| `fileName` | *string* | **Required** · Path to `.pot` file |
-| `headers` | *object* | Dictionary of PO headers to set · by default `Content-Type` is already set to `text/plain; charset=UTF-8` |
+| Name       | Type     | Details                                                                                                   |
+|:-----------|:---------|:----------------------------------------------------------------------------------------------------------|
+| `fileName` | *string* | **Required** · Path to `.pot` file                                                                        |
+| `headers`  | *object* | Dictionary of PO headers to set · by default `Content-Type` is already set to `text/plain; charset=UTF-8` |
 
 #### Return Value
 
@@ -178,14 +178,14 @@ msgstr[1] ""
 
 ##### Properties
 
-| Name | Type |
-| --- | --- |
-| `numberOfParsedFiles` | *number* |
+| Name                              | Type     |
+|:----------------------------------|:---------|
+| `numberOfParsedFiles`             | *number* |
 | `numberOfParsedFilesWithMessages` | *number* |
-| `numberOfMessages` | *number* |
-| `numberOfPluralMessages` | *number* |
-| `numberOfMessageUsages` | *number* |
-| `numberOfContexts` | *number* |
+| `numberOfMessages`                | *number* |
+| `numberOfPluralMessages`          | *number* |
+| `numberOfMessageUsages`           | *number* |
+| `numberOfContexts`                | *number* |
 
 
 ### `printStats()`
@@ -219,8 +219,8 @@ extractor
 
 #### Parameters
 
-| Name | Type | Details |
-| --- | --- | --- |
+| Name        | Type       | Details                                                     |
+|:------------|:-----------|:------------------------------------------------------------|
 | `extractor` | *function* | **Required** · Extractor function to be added to the parser |
 
 #### Return Value
@@ -233,14 +233,14 @@ extractor
 
 #### Parameters
 
-| Name | Type | Details |
-| --- | --- | --- |
-| `source` | *string* | **Required** · Source code string |
-| `fileName` | *string* | File name used for references (file and line number)<br/>if omitted, no references will be added to the catalog |
-| `options` | *object* | Parse options |
-| →&nbsp;`lineNumberStart` | *number* | Number of the first line in the source · Default is `1` |
-| →&nbsp;`transformSource` | *function* | Function that takes the source as string and returns a string · Can be useful for custom pre-processing |
-| →&nbsp;`scriptKind` | *enum* | Language variation [details below](#scriptkind) |
+| Name                     | Type       | Details                                                                                                         |
+|:-------------------------|:-----------|:----------------------------------------------------------------------------------------------------------------|
+| `source`                 | *string*   | **Required** · Source code string                                                                               |
+| `fileName`               | *string*   | File name used for references (file and line number)<br/>if omitted, no references will be added to the catalog |
+| `options`                | *object*   | Parse options                                                                                                   |
+| →&nbsp;`lineNumberStart` | *number*   | Number of the first line in the source · Default is `1`                                                         |
+| →&nbsp;`transformSource` | *function* | Function that takes the source as string and returns a string · Can be useful for custom pre-processing         |
+| →&nbsp;`scriptKind`      | *enum*     | Language variation [details below](#scriptkind)                                                                 |
 
 #### Return Value
 
@@ -253,13 +253,13 @@ extractor
 
 #### Parameters
 
-| Name | Type | Details |
-| --- | --- | --- |
-| `fileName` | *string* | **Required** · Path to the file to parse |
-| `options` | *object* | Parse options |
-| →&nbsp;`lineNumberStart` | *number* | Number of the first line in the source · Default is `1` |
+| Name                     | Type       | Details                                                                                                 |
+|:-------------------------|:-----------|:--------------------------------------------------------------------------------------------------------|
+| `fileName`               | *string*   | **Required** · Path to the file to parse                                                                |
+| `options`                | *object*   | Parse options                                                                                           |
+| →&nbsp;`lineNumberStart` | *number*   | Number of the first line in the source · Default is `1`                                                 |
 | →&nbsp;`transformSource` | *function* | Function that takes the source as string and returns a string · Can be useful for custom pre-processing |
-| →&nbsp;`scriptKind` | *enum* | Language variation [details below](#scriptkind) |
+| →&nbsp;`scriptKind`      | *enum*     | Language variation [details below](#scriptkind)                                                         |
 
 #### Return Value
 
@@ -272,14 +272,14 @@ extractor
 
 #### Parameters
 
-| Name | Type | Details |
-| --- | --- | --- |
-| `pattern` | *string* | **Required** · Glob pattern · see [node-glob][node-glob-primer] for details |
-| `globOptions` | *object* | Options for node-glob · details in the [node-glob docs][node-glob-options] |
-| `options` | *object* | Parse options |
-| →&nbsp;`lineNumberStart` | *number* | Number of the first line in the source · Default is `1` |
+| Name                     | Type       | Details                                                                                                 |
+|:-------------------------|:-----------|:--------------------------------------------------------------------------------------------------------|
+| `pattern`                | *string*   | **Required** · Glob pattern · see [node-glob][node-glob-primer] for details                             |
+| `globOptions`            | *object*   | Options for node-glob · details in the [node-glob docs][node-glob-options]                              |
+| `options`                | *object*   | Parse options                                                                                           |
+| →&nbsp;`lineNumberStart` | *number*   | Number of the first line in the source · Default is `1`                                                 |
 | →&nbsp;`transformSource` | *function* | Function that takes the source as string and returns a string · Can be useful for custom pre-processing |
-| →&nbsp;`scriptKind` | *enum* | Language variation [details below](#scriptkind) |
+| →&nbsp;`scriptKind`      | *enum*     | Language variation [details below](#scriptkind)                                                         |
 
 #### Return Value
 
@@ -314,31 +314,31 @@ ts.SyntaxKind.External; // = 5
 
 #### Parameters
 
-| Name | Type | Details |
-| --- | --- | --- |
-| `calleeName` | *string* | **Required** · Name of the function |
-| `options` | *object* | Options to configure the extractor function |
+| Name               | Type     | Details                                                        |
+|:-------------------|:---------|:---------------------------------------------------------------|
+| `calleeName`       | *string* | **Required** · Name of the function                            |
+| `options`          | *object* | Options to configure the extractor function                    |
 | →&nbsp;`arguments` | *object* | **Required** · See [Argument Mapping](#argument-mapping) below |
-| →&nbsp;`comments` | *object* | See [Comment Options](#comment-options) below |
+| →&nbsp;`comments`  | *object* | See [Comment Options](#comment-options) below                  |
 
 ##### Argument Mapping
 
-| Name | Type | Details |
-| --- | --- | --- |
-| `text` | *number* | **Required** · Position of the argument containing the message text |
-| `textPlural` | *number* | Position of the argument containing the plural message text |
-| `context` | *number* | Position of the argument containing the message context |
+| Name         | Type     | Details                                                             |
+|:-------------|:---------|:--------------------------------------------------------------------|
+| `text`       | *number* | **Required** · Position of the argument containing the message text |
+| `textPlural` | *number* | Position of the argument containing the plural message text         |
+| `context`    | *number* | Position of the argument containing the message context             |
 
 ##### Comment Options
 
 If omitted, it will extract all comments on the same line (i.e. `sameLineLeading` and `sameLineTrailing`).
 
-| Name | Type | Default | Details |
-| --- | --- | --- | --- |
-| `sameLineLeading` | *boolean* | `false` | If set to `true`, all comments that are **on the same line** and appear **before** the expression will get extracted |
-| `otherLineLeading` | *boolean* | `false` | If set to `true`, all comments that are on **previous lines** above the expression will get extracted |
-| `sameLineTrailing` | *boolean* | `false` | If set to `true`, all comments that are **on the same line** and appear **after** the expression will get extracted |
-| `regex` | *RegExp* | | If provided, comments are only extracted if their text matches this regular expression. If the regex has capturing groups, the first one will be used for extraction of the comment. |
+| Name               | Type      | Default | Details                                                                                                                                                                              |
+|:-------------------|:----------|:--------|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `sameLineLeading`  | *boolean* | `false` | If set to `true`, all comments that are **on the same line** and appear **before** the expression will get extracted                                                                 |
+| `otherLineLeading` | *boolean* | `false` | If set to `true`, all comments that are on **previous lines** above the expression will get extracted                                                                                |
+| `sameLineTrailing` | *boolean* | `false` | If set to `true`, all comments that are **on the same line** and appear **after** the expression will get extracted                                                                  |
+| `regex`            | *RegExp*  |         | If provided, comments are only extracted if their text matches this regular expression. If the regex has capturing groups, the first one will be used for extraction of the comment. |
 
 #### Return Value
 
@@ -367,8 +367,8 @@ extractor
 
 #### Parameters
 
-| Name | Type | Details |
-| --- | --- | --- |
+| Name        | Type       | Details                                                     |
+|:------------|:-----------|:------------------------------------------------------------|
 | `extractor` | *function* | **Required** · Extractor function to be added to the parser |
 
 #### Return Value
@@ -381,13 +381,13 @@ extractor
 
 #### Parameters
 
-| Name | Type | Details |
-| --- | --- | --- |
-| `source` | *string* | **Required** · Source code string |
-| `fileName` | *string* | File name used for references (file and line number)<br/>if omitted, no references will be added to the catalog |
-| `options` | *object* | Parse options |
-| →&nbsp;`lineNumberStart` | *number* | Number of the first line in the source · Default is `1` |
-| →&nbsp;`transformSource` | *function* | Function that takes the source as string and returns a string · Can be useful for custom pre-processing |
+| Name                     | Type       | Details                                                                                                         |
+|:-------------------------|:-----------|:----------------------------------------------------------------------------------------------------------------|
+| `source`                 | *string*   | **Required** · Source code string                                                                               |
+| `fileName`               | *string*   | File name used for references (file and line number)<br/>if omitted, no references will be added to the catalog |
+| `options`                | *object*   | Parse options                                                                                                   |
+| →&nbsp;`lineNumberStart` | *number*   | Number of the first line in the source · Default is `1`                                                         |
+| →&nbsp;`transformSource` | *function* | Function that takes the source as string and returns a string · Can be useful for custom pre-processing         |
 
 #### Return Value
 
@@ -400,11 +400,11 @@ extractor
 
 #### Parameters
 
-| Name | Type | Details |
-| --- | --- | --- |
-| `fileName` | *string* | **Required** · Path to the file to parse |
-| `options` | *object* | Parse options |
-| →&nbsp;`lineNumberStart` | *number* | Number of the first line in the source · Default is `1` |
+| Name                     | Type       | Details                                                                                                 |
+|:-------------------------|:-----------|:--------------------------------------------------------------------------------------------------------|
+| `fileName`               | *string*   | **Required** · Path to the file to parse                                                                |
+| `options`                | *object*   | Parse options                                                                                           |
+| →&nbsp;`lineNumberStart` | *number*   | Number of the first line in the source · Default is `1`                                                 |
 | →&nbsp;`transformSource` | *function* | Function that takes the source as string and returns a string · Can be useful for custom pre-processing |
 
 #### Return Value
@@ -418,12 +418,12 @@ extractor
 
 #### Parameters
 
-| Name | Type | Details |
-| --- | --- | --- |
-| `pattern` | *string* | **Required** · Glob pattern · see [node-glob][node-glob-primer] for details |
-| `globOptions` | *object* | Options for node-glob · details in the [node-glob docs][node-glob-options] |
-| `options` | *object* | Parse options |
-| →&nbsp;`lineNumberStart` | *number* | Number of the first line in the source · Default is `1` |
+| Name                     | Type       | Details                                                                                                 |
+|:-------------------------|:-----------|:--------------------------------------------------------------------------------------------------------|
+| `pattern`                | *string*   | **Required** · Glob pattern · see [node-glob][node-glob-primer] for details                             |
+| `globOptions`            | *object*   | Options for node-glob · details in the [node-glob docs][node-glob-options]                              |
+| `options`                | *object*   | Parse options                                                                                           |
+| →&nbsp;`lineNumberStart` | *number*   | Number of the first line in the source · Default is `1`                                                 |
 | →&nbsp;`transformSource` | *function* | Function that takes the source as string and returns a string · Can be useful for custom pre-processing |
 
 #### Return Value
@@ -441,12 +441,12 @@ extractor
 
 #### Parameters
 
-| Name | Type | Details |
-| --- | --- | --- |
-| `selector` | *string* | **Required** · [CSS selector](#css-selectors) |
-| `attributeName` | *string* | **Required** · Name of the attribute that contains the message text |
-| `options` | *object* | Options to configure the extractor function |
-| →&nbsp;`attributes` | *object* | See [Argument Mapping](#argument-mapping) below |
+| Name                | Type     | Details                                                             |
+|:--------------------|:---------|:--------------------------------------------------------------------|
+| `selector`          | *string* | **Required** · [CSS selector](#css-selectors)                       |
+| `attributeName`     | *string* | **Required** · Name of the attribute that contains the message text |
+| `options`           | *object* | Options to configure the extractor function                         |
+| →&nbsp;`attributes` | *object* | See [Argument Mapping](#argument-mapping) below                     |
 
 #### Return Value
 
@@ -456,12 +456,12 @@ extractor
 
 #### Parameters
 
-| Name | Type | Details |
-| --- | --- | --- |
-| `selector` | *string* | **Required** · [CSS selector](#css-selectors) |
-| `options` | *object* | Options to configure the extractor function |
+| Name                | Type     | Details                                          |
+|:--------------------|:---------|:-------------------------------------------------|
+| `selector`          | *string* | **Required** · [CSS selector](#css-selectors)    |
+| `options`           | *object* | Options to configure the extractor function      |
 | →&nbsp;`attributes` | *object* | See [Argument Mapping](#attribute-mapping) below |
-| →&nbsp;`content` | *object* | See [Content Options](#content-options) below |
+| →&nbsp;`content`    | *object* | See [Content Options](#content-options) below    |
 
 #### Return Value
 
@@ -488,18 +488,18 @@ The following selectors (and any valid combination of them) are supported:
 
 #### Attribute Mapping
 
-| Name | Type | Details |
-| --- | --- | --- |
+| Name         | Type     | Details                                                  |
+|:-------------|:---------|:---------------------------------------------------------|
 | `textPlural` | *number* | Name of the attribute containing the plural message text |
-| `context` | *number* | Name of the attribute containing the message context |
+| `context`    | *number* | Name of the attribute containing the message context     |
 
 #### Content Options
 
-| Name | Type | Default | Details |
-| --- | --- | --- | --- |
-| `trimWhiteSpace` | *boolean* | `true` | If set to `true`, white space at the very beginning and at the end of the content will get removed |
-| `preserveIndentation` | *boolean* | `false` | If set to `true`, white space at the beginning of the line will not get removed |
-| `replaceNewLines` | *false* or *string* | `false` | If a string is provided all new lines will be replaced with it | 
+| Name                  | Type                | Default | Details                                                                                            |
+|:----------------------|:--------------------|:--------|:---------------------------------------------------------------------------------------------------|
+| `trimWhiteSpace`      | *boolean*           | `true`  | If set to `true`, white space at the very beginning and at the end of the content will get removed |
+| `preserveIndentation` | *boolean*           | `false` | If set to `true`, white space at the beginning of the line will not get removed                    |
+| `replaceNewLines`     | *false* or *string* | `false` | If a string is provided all new lines will be replaced with it                                     |
 
 [node-glob-primer]: https://github.com/isaacs/node-glob#glob-primer
 [node-glob-options]: https://github.com/isaacs/node-glob#options

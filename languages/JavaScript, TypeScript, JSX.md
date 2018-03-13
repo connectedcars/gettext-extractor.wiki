@@ -46,11 +46,11 @@ Use `[this]` instead of `this` to make the `this` keyword at the beginning optio
 
 These are some examples:
 
-| Source Code | `calleeName` |
-| --- | --- |
-| `getText(...)` | `'getText'` |
-| `getText(...)` and `this.getText(...)` | `'[this].getText'` |
-| `this.i18n.translations.get(...)` | `'this.i18n.translations.get'` |
+| Source Code                            | `calleeName`                   |
+|:---------------------------------------|:-------------------------------|
+| `getText(...)`                         | `'getText'`                    |
+| `getText(...)` and `this.getText(...)` | `'[this].getText'`             |
+| `this.i18n.translations.get(...)`      | `'this.i18n.translations.get'` |
 
 ##### Multiple Callee Names
 
