@@ -320,6 +320,7 @@ ts.SyntaxKind.External; // = 5
 | `options`          | *object* | Options to configure the extractor function                    |
 | →&nbsp;`arguments` | *object* | **Required** · See [Argument Mapping](#argument-mapping) below |
 | →&nbsp;`comments`  | *object* | See [Comment Options](#comment-options) below                  |
+| →&nbsp;`content`   | *object* | See [Content Options](#content-options) below                  |
 
 ##### Argument Mapping
 
@@ -339,6 +340,14 @@ If omitted, it will extract all comments on the same line (i.e. `sameLineLeading
 | `otherLineLeading` | *boolean* | `false` | If set to `true`, all comments that are on **previous lines** above the expression will get extracted                                                                                |
 | `sameLineTrailing` | *boolean* | `false` | If set to `true`, all comments that are **on the same line** and appear **after** the expression will get extracted                                                                  |
 | `regex`            | *RegExp*  |         | If provided, comments are only extracted if their text matches this regular expression. If the regex has capturing groups, the first one will be used for extraction of the comment. |
+
+##### Content Options
+
+| Name                  | Type                | Default | Details                                                                                            |
+|:----------------------|:--------------------|:--------|:---------------------------------------------------------------------------------------------------|
+| `trimWhiteSpace`      | *boolean*           | `false` | If set to `true`, white space at the very beginning and at the end of the content will get removed |
+| `preserveIndentation` | *boolean*           | `true`  | If set to `false`, white space at the beginning of the line will get removed                       |
+| `replaceNewLines`     | *false* or *string* | `false` | If a string is provided all new lines will be replaced with it                                     |
 
 #### Return Value
 
@@ -446,7 +455,7 @@ extractor
 | `selector`          | *string* | **Required** · [CSS selector](#css-selectors)                       |
 | `attributeName`     | *string* | **Required** · Name of the attribute that contains the message text |
 | `options`           | *object* | Options to configure the extractor function                         |
-| →&nbsp;`attributes` | *object* | See [Argument Mapping](#argument-mapping) below                     |
+| →&nbsp;`attributes` | *object* | See [Attribute Mapping](#attribute-mapping) below |
 
 #### Return Value
 
@@ -460,8 +469,8 @@ extractor
 |:--------------------|:---------|:-------------------------------------------------|
 | `selector`          | *string* | **Required** · [CSS selector](#css-selectors)    |
 | `options`           | *object* | Options to configure the extractor function      |
-| →&nbsp;`attributes` | *object* | See [Argument Mapping](#attribute-mapping) below |
-| →&nbsp;`content`    | *object* | See [Content Options](#content-options) below    |
+| →&nbsp;`attributes` | *object* | See [Attribute Mapping](#attribute-mapping) below |
+| →&nbsp;`content` | *object* | See [Content Options](#content-options-1) below |
 
 #### Return Value
 

@@ -60,6 +60,8 @@ If you have differently named calls, that have the same arguments to be extracte
 
 The second parameter is an options object which must contain an `arguments` property. It describes which function arguments contain message data and should get extracted.
 
+> **Note:** Template literals are supported, but only **without placeholders**. Since the string containing placeholders isn't available during runtime those can't be used for translations anyway.
+
 There are three different pieces of message information that can be extracted and for each of them you can specify the position (starting with zero) of the corresponding argument:
 
 - `text`
@@ -69,6 +71,8 @@ There are three different pieces of message information that can be extracted an
 `text` is required in any case, the others are optional.
 
 > **Note:** Arguments that are not mapped to one of the above properties will just be ignored.
+
+You may customize how strings, especially multi-line strings, are treated (e.g. indentation whitespace) using the `content` property of `options`. More on this in the [[API Reference|API Reference#content-options]]
 
 ##### Comments
 

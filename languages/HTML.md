@@ -52,7 +52,7 @@ The second parameter is an `options` object which can contain an optional `attri
 - `textPlural`
 - `context`
 
-You can also customize how the element content should be treated (e.g. trimming whitespace) under the `content` property in `options`. More on this in the [[API Reference|API Reference#content-options]]
+You can also customize how the element content should be treated (e.g. trimming whitespace) under the `content` property in `options`. More on this in the [[API Reference|API Reference#content-options-1]]
 
 ### Text from Attribute Value
 
