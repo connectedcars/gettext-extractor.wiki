@@ -65,7 +65,7 @@
 
 #### Return Value
 
-*array* · List of message objects, properties are described below 
+*array* · List of message objects, properties are described below
 
 
 | Name         | Type       | Details                                                       |
@@ -343,11 +343,11 @@ If omitted, it will extract all comments on the same line (i.e. `sameLineLeading
 
 ##### Content Options
 
-| Name                  | Type                | Default | Details                                                                                            |
-|:----------------------|:--------------------|:--------|:---------------------------------------------------------------------------------------------------|
-| `trimWhiteSpace`      | *boolean*           | `false` | If set to `true`, white space at the very beginning and at the end of the content will get removed |
-| `preserveIndentation` | *boolean*           | `true`  | If set to `false`, white space at the beginning of the line will get removed                       |
-| `replaceNewLines`     | *false* or *string* | `false` | If a string is provided all new lines will be replaced with it                                     |
+| Name                  | Type                | Default | Details                                                                                                                                                                                                                                             |
+|:----------------------|:--------------------|:--------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `trimWhiteSpace`      | *boolean*           | `false` | If set to `true`, white space at the very beginning and at the end of the content will get removed<br/>Normally this behaves like `.trim()`, however if `preserveIndentation` is `true`, the indentation of the first content line is kept as well. |
+| `preserveIndentation` | *boolean*           | `true`  | If set to `false`, white space at the beginning of the line will get removed                                                                                                                                                                        |
+| `replaceNewLines`     | *false* or *string* | `false` | If a string is provided all new lines will be replaced with it                                                                                                                                                                                      |
 
 #### Return Value
 
@@ -504,11 +504,11 @@ The following selectors (and any valid combination of them) are supported:
 
 #### Content Options
 
-| Name                  | Type                | Default | Details                                                                                            |
-|:----------------------|:--------------------|:--------|:---------------------------------------------------------------------------------------------------|
-| `trimWhiteSpace`      | *boolean*           | `true`  | If set to `true`, white space at the very beginning and at the end of the content will get removed |
-| `preserveIndentation` | *boolean*           | `false` | If set to `true`, white space at the beginning of the line will not get removed                    |
-| `replaceNewLines`     | *false* or *string* | `false` | If a string is provided all new lines will be replaced with it                                     |
+| Name                  | Type                | Default | Details                                                                                                                                                                                                                                             |
+|:----------------------|:--------------------|:--------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `trimWhiteSpace`      | *boolean*           | `true`  | If set to `true`, white space at the very beginning and at the end of the content will get removed<br/>Normally this behaves like `.trim()`, however if `preserveIndentation` is `true`, the indentation of the first content line is kept as well. |
+| `preserveIndentation` | *boolean*           | `false` | If set to `true`, white space at the beginning of the line will not get removed                                                                                                                                                                     |
+| `replaceNewLines`     | *false* or *string* | `false` | If a string is provided all new lines will be replaced with it                                                                                                                                                                                      |
 
 [node-glob-primer]: https://github.com/isaacs/node-glob#glob-primer
 [node-glob-options]: https://github.com/isaacs/node-glob#options
