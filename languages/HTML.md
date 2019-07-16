@@ -16,7 +16,7 @@ The returned parser instance offers the following methods for parsing source cod
 
 `parseString(source, [fileName], [options])` parses a string.
 
-More details can be found in the [[API Reference|API Reference#htmlparser]]. 
+More details can be found in the [[API Reference|API Reference#htmlparser]].
 
 <br/>
 
@@ -32,7 +32,8 @@ This factory creates an extractor function that can extract the message text fro
 HtmlExtractors.elementContent('translate', {
     attributes: {
         textPlural: 'translate-plural',
-        context: 'translate-context'
+        context: 'translate-context',
+        comment: 'translate-comment'
     }
 })
 ```
@@ -51,6 +52,7 @@ The second parameter is an `options` object which can contain an optional `attri
 
 - `textPlural`
 - `context`
+- `comment`
 
 You can also customize how the element content should be treated (e.g. trimming whitespace) under the `content` property in `options`. More on this in the [[API Reference|API Reference#content-options-1]]
 
@@ -62,7 +64,8 @@ This factory creates an extractor function that can extract the message text and
 HtmlExtractors.elementAttribute('[translate-text]', 'translate-text', {
     attributes: {
         textPlural: 'translate-plural',
-        context: 'translate-context'
+        context: 'translate-context',
+        comment: 'translate-comment'
     }
 })
 ```
@@ -79,6 +82,7 @@ The third parameter is an `options` object which can contain an optional `attrib
 
 - `textPlural`
 - `context`
+- `comment`
 
 ### Embedded JavaScript
 
@@ -113,7 +117,7 @@ HtmlExtractors.embeddedJs('script[type=text/javascript]', jsParser);
     <ul class="user-menu">
         <li translate translation-context="Menu" translate-plural="{{n}} notifications">{{n}} notification</li>
         <li translate translation-context="Menu">Settings</li>
-        <li translate translation-context="Menu">Logout</li>
+        <li translate translation-context="Menu" translation-comment="Comment">Logout</li>
     </ul>
 </header>
 ```
@@ -128,7 +132,8 @@ extractor
         HtmlExtractors.elementContent('[translate]', {
             attributes: {
                 textPlural: 'translate-plural',
-                context: 'translation-context'
+                context: 'translation-context',
+                comment: 'translation-comment'
             }
         }),
         HtmlExtractors.elementAttribute('[translate-alt]', 'alt')
@@ -152,6 +157,7 @@ msgid_plural "{{n}} notifications"
 msgstr[0] ""
 msgstr[1] ""
 
+#. Comment
 #: header.html:6
 msgctxt "Menu"
 msgid "Logout"

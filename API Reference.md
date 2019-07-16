@@ -499,8 +499,9 @@ The following selectors (and any valid combination of them) are supported:
 
 | Name         | Type     | Details                                                  |
 |:-------------|:---------|:---------------------------------------------------------|
-| `textPlural` | *number* | Name of the attribute containing the plural message text |
-| `context`    | *number* | Name of the attribute containing the message context     |
+| `textPlural` | *string* | Name of the attribute containing the plural message text |
+| `context`    | *string* | Name of the attribute containing the message context     |
+| `comment`    | *string* | Name of the attribute containing the comment             |
 
 #### Content Options
 
