@@ -296,12 +296,12 @@ The enum values can be imported from the `typescript` package. The available opt
 ```javascript
 const ts = require('typescript');
 
-ts.SyntaxKind.Unknown; // = 0
-ts.SyntaxKind.JS; // = 1
-ts.SyntaxKind.JSX; // = 2
-ts.SyntaxKind.TS; // = 3
-ts.SyntaxKind.TSX; // = 4
-ts.SyntaxKind.External; // = 5
+ts.ScriptKind.Unknown; // = 0
+ts.ScriptKind.JS; // = 1
+ts.ScriptKind.JSX; // = 2
+ts.ScriptKind.TS; // = 3
+ts.ScriptKind.TSX; // = 4
+ts.ScriptKind.External; // = 5
 ```
 
 ---
