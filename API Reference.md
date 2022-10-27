@@ -455,7 +455,8 @@ extractor
 | `selector`          | *string* | **Required** · [CSS selector](#css-selectors)                       |
 | `attributeName`     | *string* | **Required** · Name of the attribute that contains the message text |
 | `options`           | *object* | Options to configure the extractor function                         |
-| →&nbsp;`attributes` | *object* | See [Attribute Mapping](#attribute-mapping) below |
+| →&nbsp;`attributes` | *object* | See [Attribute Mapping](#attribute-mapping) below                   |
+| →&nbsp;`content`    | *object* | See [Content Options](#content-options-1) below                     |
 
 #### Return Value
 
@@ -465,12 +466,12 @@ extractor
 
 #### Parameters
 
-| Name                | Type     | Details                                          |
-|:--------------------|:---------|:-------------------------------------------------|
-| `selector`          | *string* | **Required** · [CSS selector](#css-selectors)    |
-| `options`           | *object* | Options to configure the extractor function      |
-| →&nbsp;`attributes` | *object* | See [Attribute Mapping](#attribute-mapping) below |
-| →&nbsp;`content` | *object* | See [Content Options](#content-options-1) below |
+| Name                | Type     | Details                                            |
+|:--------------------|:---------|:---------------------------------------------------|
+| `selector`          | *string* | **Required** · [CSS selector](#css-selectors)      |
+| `options`           | *object* | Options to configure the extractor function        |
+| →&nbsp;`attributes` | *object* | See [Attribute Mapping](#attribute-mapping) below  |
+| →&nbsp;`content`    | *object* | See [Content Options](#content-options-1) below    |
 
 #### Return Value
 
@@ -505,11 +506,11 @@ The following selectors (and any valid combination of them) are supported:
 
 #### Content Options
 
-| Name                  | Type                | Default | Details                                                                                                                                                                                                                                             |
-|:----------------------|:--------------------|:--------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `trimWhiteSpace`      | *boolean*           | `true`  | If set to `true`, white space at the very beginning and at the end of the content will get removed<br/>Normally this behaves like `.trim()`, however if `preserveIndentation` is `true`, the indentation of the first content line is kept as well. |
-| `preserveIndentation` | *boolean*           | `false` | If set to `true`, white space at the beginning of the line will not get removed                                                                                                                                                                     |
-| `replaceNewLines`     | *false* or *string* | `false` | If a string is provided all new lines will be replaced with it                                                                                                                                                                                      |
+| Name                  | Type                | Default (content) | Default (attributes) | Details                                                                                                                                                                                                                                             |
+|:----------------------|:--------------------|:------------------|:---------------------|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `trimWhiteSpace`      | *boolean*           | `true`            | `false`              | If set to `true`, white space at the very beginning and at the end of the content will get removed<br/>Normally this behaves like `.trim()`, however if `preserveIndentation` is `true`, the indentation of the first content line is kept as well. |
+| `preserveIndentation` | *boolean*           | `false`           | `true`               | If set to `true`, white space at the beginning of the line will not get removed                                                                                                                                                                     |
+| `replaceNewLines`     | *false* or *string* | `false`           | `false`              | If a string is provided all new lines will be replaced with it                                                                                                                                                                                      |
 
 [node-glob-primer]: https://github.com/isaacs/node-glob#glob-primer
 [node-glob-options]: https://github.com/isaacs/node-glob#options
