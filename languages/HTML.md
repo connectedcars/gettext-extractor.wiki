@@ -105,6 +105,8 @@ let jsParser = extractor.createJsParser([
 HtmlExtractors.embeddedJs('script[type=text/javascript]', jsParser);
 ```
 
+The same can be accomplished for attributes using [[embeddedAttributeJs|API Reference#embeddedattributejsfilter-jsparser]].
+
 <br/>
 
 ## Full Example

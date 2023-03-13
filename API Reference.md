@@ -490,6 +490,19 @@ extractor
 
 *function* · An extractor function that runs content from HTML elements through the provided JsParser.
 
+### `embeddedAttributeJs(filter, jsParser)`
+
+#### Parameters
+
+| Name                | Type                   | Details                                                                                                                     |
+|:--------------------|:-----------------------|:----------------------------------------------------------------------------------------------------------------------------|
+| `filter`            | *RegExp* or *function* | **Required** · RegExp to be tested against the attribute name or predicate function which receives the whole attribute node |
+| `jsParser`          | *object*               | **Required** · [JsParser](#jsparser) instance                                                                               |
+
+#### Return Value
+
+*function* · An extractor function that runs content from HTML attributes through the provided JsParser.
+
 ### CSS Selectors
 
 For selecting HTML elements, the extractor function factories use (a subset of) CSS selectors.
