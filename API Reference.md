@@ -477,6 +477,19 @@ extractor
 
 *function* · An extractor function that extracts content from HTML elements.
 
+### `embeddedJs(selector, jsParser)`
+
+#### Parameters
+
+| Name                | Type     | Details                                       |
+|:--------------------|:---------|:----------------------------------------------|
+| `selector`          | *string* | **Required** · [CSS selector](#css-selectors) |
+| `jsParser`          | *object* | **Required** · [JsParser](#jsparser) instance |
+
+#### Return Value
+
+*function* · An extractor function that runs content from HTML elements through the provided JsParser.
+
 ### CSS Selectors
 
 For selecting HTML elements, the extractor function factories use (a subset of) CSS selectors.
