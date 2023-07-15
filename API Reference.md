@@ -353,6 +353,18 @@ If omitted, it will extract all comments on the same line (i.e. `sameLineLeading
 
 *function* · An extractor function that extracts messages from call expressions.
 
+### `htmlTemplate(htmlParser)`
+
+#### Parameters
+
+| Name         | Type     | Details                                           |
+|:-------------|:---------|:--------------------------------------------------|
+| `htmlParser` | *object* | **Required** · [HtmlParser](#htmlparser) instance |
+
+#### Return Value
+
+*function* · An extractor function that runs every string through the provided HtmlParser.
+
 ---
 
 ## HtmlParser

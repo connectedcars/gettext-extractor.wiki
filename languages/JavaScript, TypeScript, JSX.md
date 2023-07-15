@@ -83,6 +83,29 @@ This extractor function can also pull comments from your code and add them to th
 By default all comments on the same line (before or after) of the call expression are extracted. You can change this configuration by adding a `comments` object to the `options` you pass in.
 All available settings are listed in the [[API Reference|API Reference#comment-options]].
 
+### Embedded HTML
+
+If your JavaScript contains strings of HTML, you can extract messages from that code as well.
+To do this, you have to create a [[HTML Parser|HTML]] first, and pass it to this extractor function factory.
+
+For all strings and template strings, the extractor function will pass the contents to the HTML parser to parse it as if it was a normal file.
+
+Here's an example:
+
+```javascript
+let htmlParser = extractor.createHtmlParser([
+    HtmlExtractors.elementContent('[translate]', {
+        attributes: {
+            textPlural: 'translate-plural',
+            context: 'translation-context',
+            comment: 'translation-comment'
+        }
+    })
+]);
+
+JsExtractors.htmlTemplate(htmlParser);
+```
+
 <br/>
 
 ## Full Example
